@@ -31,3 +31,6 @@ Insights and Recommendations
 3.	More should be done in terms of promotions and marketing across Canada, France, Germany and the UK, as they jointly accounted for only 39% of total revenue.
 4.	Concerted efforts should be made to consolidate the customer base in the US and Australia, as they accounted for 61% of total revenue.
 
+Dashboard Screenshot
+
+<img width="1366" height="768" alt="Screenshot AdventureWorks" src="https://github.com/user-attachments/assets/6f39569d-d347-4868-b30f-d867d8fd5775" />

@@ -34,6 +34,6 @@ Insights and Recommendations
 Dashboard Screenshot
 
 
-<img width="1366" height="768" alt="AdventureWorks Screenshot" src="https://github.com/user-attachments/assets/643362ea-ad9d-4a59-afc6-cfdb55f3864f" />
 
 
+<img width="1366" height="768" alt="AdventureWorks Screenshot" src="https://github.com/user-attachments/assets/964a10c6-5321-468c-8d9c-6b3388d9500c" />
